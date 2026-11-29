@@ -34,6 +34,10 @@
 
 - **Specimen Signature Reader** — Specimen signature document reading.
 
+### 🎨 T2I models & inference
+
+- **[ImageHub](https://github.com/gorkemgul/imagehub)** — Open-weight image generation models reimplemented in pure PyTorch behind one API, with exact parity against the reference implementations.
+
 ### 📚 Model & Architecture Catalogs
 
 - **[Awesome Text-to-Image Architectures](https://github.com/gorkemgul/awesome-text-to-image-architectures)** — A visual catalog of text-to-image architectures with model diagrams, concise descriptions, and primary sources.
